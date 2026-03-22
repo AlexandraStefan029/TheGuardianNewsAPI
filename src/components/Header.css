@@ -1,0 +1,59 @@
+.Header .nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.Header .nav .logo-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+}
+
+.Header .menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+.Header .custom-dropdown-menu {
+  display: flex;
+}
+
+.Header .nav a:hover {
+  color: var(--text-secondary);
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .Header .nav .logo-title {
+    font-size: 1.5rem;
+  }
+
+  .Header .custom-dropdown-menu {
+    display: none;
+  }
+
+  .Header .menu-icon {
+    display: block;
+  }
+
+  .Header .menu-icon-container {
+    position: relative;
+  }
+
+  .Header .display-mobile-menu {
+    display: block;
+    width: 100%;
+
+    position: fixed;
+    top: 77px;
+    left: 0;
+
+    background-color: var(--bg-dark);
+  }
+}
